@@ -1,0 +1,21 @@
+# --- Demo UI ---
+gradio>=6.0
+
+# --- YOLOv5 (loaded at runtime through torch.hub from ultralytics/yolov5) ---
+# Mirrors https://github.com/ultralytics/yolov5/blob/master/requirements.txt
+# so the hub loader does not try to pip-install anything on startup.
+torch>=1.8.0
+torchvision>=0.9.0
+ultralytics>=8.4.233
+ultralytics-thop>=2.2.5
+opencv-python-headless>=4.6.0
+matplotlib>=3.3
+numpy>=1.23.5
+pandas>=1.1.4
+pillow>=10.3.0
+psutil
+requests>=2.32.2
+scipy>=1.4.1
+seaborn>=0.11.0
+packaging
+setuptools>=70.0.0

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Gradio runtime files
+.gradio/
+flagged/
+
+# Pretrained COCO model that torch.hub downloads when demo/weights/best.pt is missing
+yolov5*.pt
+
+# YOLOv5 training output (copy runs/train/exp*/weights/best.pt to demo/weights/ instead)
+runs/
+
+# Portfolio website component: it belongs in the portfolio site's own repo
+portfolio-card/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
